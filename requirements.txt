@@ -1,0 +1,7 @@
+Created by Rana Jay
+
+-- requirements library
+
+openai
+streamlit
+google-generativeai
